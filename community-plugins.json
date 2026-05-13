@@ -24792,5 +24792,12 @@
     "author": "vicky469",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Side comments for both humans and agents.",
     "repo": "vicky469/aside"
+  },
+  {
+    "id": "obsidian-claude-code-chat",
+    "name": "Claude Code Chat",
+    "author": "ODDOLIVE",
+    "description": "Chat with the Claude Code CLI from an Obsidian side panel. Supports OAuth or API key, session resume, attachments, and Markdown export.",
+    "repo": "ODDOLIVE/obsidian-claude-code-chat"
   }
 ]
